@@ -1,0 +1,18 @@
+    1  pwd
+    2  ls
+    3  echo "Nome: Sofia Nogueira" > identificacao.txt
+    4  echo "NMEC: 141379" >> identificacao.txt
+    5  ls
+    6  cat identificacao.txt
+    7  git add identificacao.txt
+    8  git commit -m "Adiciona ficheiro de identificacao"
+    9  git commit --amend -m "Tarefa 1: adiciona o ficheiro de identificação"
+   10  git push
+   11  mkdir js css
+   12  cd js
+   13  echo //ficheiro de script > script.js
+   14  touch ../css/style.css
+   15  cd..
+   16  cd ..
+   17  pwd
+   18  history > cmdsTarefa2.txt
